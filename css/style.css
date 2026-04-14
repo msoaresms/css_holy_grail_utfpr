@@ -1,0 +1,55 @@
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+}
+
+header,
+footer {
+  background-color: grey;
+  padding: 1rem;
+}
+
+.container {
+  display: flex;
+  flex: 1;
+}
+
+nav,
+aside {
+  padding: .5rem;
+  align-content: center;
+  flex: 1;
+}
+
+nav {
+  background-color: orange;
+}
+
+aside {
+  background-color: lightsalmon;
+}
+
+section {
+  background-color: lightcoral;
+  padding: .5rem;
+  align-content: center;
+  flex: 2;
+}
+
+@media (max-width: 600px) {
+  .container {
+    flex-direction: column;
+  }
+
+  section {
+    order: 1;
+  }
+
+  nav,
+  aside {
+    order: 2;
+  }
+}
